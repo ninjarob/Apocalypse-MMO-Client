@@ -1,0 +1,60 @@
+# Unreal Engine
+Saved/
+Intermediate/
+DerivedDataCache/
+Build/
+Binaries/
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Build Results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Unreal specific
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Starter Content (if you want to exclude it)
+# Content/StarterContent/
+
+# Marketplace/Asset Packs (optional)
+# Content/Megascans/
+# Content/ParagonCharacters/
